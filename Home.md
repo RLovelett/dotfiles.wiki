@@ -46,6 +46,16 @@ gsettings set org.gnome.desktop.interface monospace-font-name "Source Code Pro f
 gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Semi-Bold 11"
 ```
 
+## 10. GNOME Extensions
+
+* [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
+* [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
+* [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
+* [Freon](https://extensions.gnome.org/extension/841/freon/)
+* [Multi-Monitors Add-on](https://extensions.gnome.org/extension/921/multi-monitors-add-on/)
+* [Sound Input & Output Device Chooser](https://extensions.gnome.org/extension/906/sound-output-device-chooser/)
+* [User Themes](https://extensions.gnome.org/extension/19/user-themes/)
+
 ### Links
 
 [Where can I get a list of SCHEMA / PATH / KEY to use with gsettings?](https://askubuntu.com/questions/155305/where-can-i-get-a-list-of-schema-path-key-to-use-with-gsettings)
