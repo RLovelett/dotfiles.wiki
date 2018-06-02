@@ -5,7 +5,7 @@
 3. YubiKey
 4. Antigen
 5. Powerline
-6. Nord
+6. Tilix and Nord
 7. U2F Firefox
 8. Themes
 9. Fonts
