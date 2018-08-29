@@ -60,3 +60,21 @@ gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Se
 
 [Where can I get a list of SCHEMA / PATH / KEY to use with gsettings?](https://askubuntu.com/questions/155305/where-can-i-get-a-list-of-schema-path-key-to-use-with-gsettings)
 
+### Scripts
+
+```bash
+#!/bin/bash
+# Gnome 3 can be customized from the command line via the gsettings command
+# This script should help you to find what you're looking for by
+# listing the ranges for all keys for each schema
+
+for schema in $(gsettings list-schemas | sort)
+do
+    for key in $(gsettings list-keys $schema | sort)
+    do
+        value="$(gsettings range $schema $key | tr "\n" " ")"
+        echo "$schema :: $key :: $value = $(gsettings get $schema $key 2> /dev/null)"
+    done
+done
+```
+
