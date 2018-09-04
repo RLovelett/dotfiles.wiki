@@ -80,6 +80,8 @@ gnomeshell-extension-manage --install --extension-id 841 --user
 
 ```
 gnomeshell-extension-manage --install --extension-id 921 --user
+sudo cp $HOME/.local/share/gnome-shell/extensions/multi-monitors-add-on@spin83/schemas/org.gnome.shell.extensions.multi-monitors-add-on.gschema.xml /usr/share/glib-2.0/schemas
+sudo glib-compile-schemas /usr/share/glib-2.0/schemas
 ```
 
 [[images/multi-monitor-settings.png]]
