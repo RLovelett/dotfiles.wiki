@@ -51,13 +51,13 @@ gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Se
 * [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 517 --user
+gnomeshell-extension-manage --install --extension-id 517 --version 3.26 --user
 ```
 
 * [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 945 --user
+gnomeshell-extension-manage --install --extension-id 945 --version 3.26 --user
 ```
 
 * [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
@@ -81,7 +81,7 @@ gnomeshell-extension-manage --install --extension-id 921 --user
 * [Sound Input & Output Device Chooser](https://extensions.gnome.org/extension/906/sound-output-device-chooser/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 906 --user
+gnomeshell-extension-manage --install --extension-id 906 --version 3.22 --user
 ```
 
 * [User Themes](https://extensions.gnome.org/extension/19/user-themes/)
