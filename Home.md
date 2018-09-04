@@ -153,6 +153,8 @@ gnomeshell-extension-manage --install --extension-id 841 --user
 gnomeshell-extension-manage --install --extension-id 921 --user
 ```
 
+[[images/multi-monitor-settings.png]]
+
 * [Sound Input & Output Device Chooser](https://extensions.gnome.org/extension/906/sound-output-device-chooser/)
 
 ```
