@@ -68,6 +68,28 @@ gnomeshell-extension-manage --install --extension-id 945 --version 3.26 --user
 gnomeshell-extension-manage --install --extension-id 1160 --user
 sudo cp $HOME/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com/schemas/org.gnome.shell.extensions.dash-to-panel.gschema.xml /usr/share/glib-2.0/schemas
 sudo glib-compile-schemas /usr/share/glib-2.0/schemas
+
+gsettings set org.gnome.shell.extensions.dash-to-panel appicon-margin 4
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-1 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-2 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-3 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-4 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-unfocused-1 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-unfocused-2 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-unfocused-3 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-color-unfocused-4 '#5294e2'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-position 'BOTTOM'
+gsettings set org.gnome.shell.extensions.dash-to-panel dot-style-focused 'METRO'
+gsettings set org.gnome.shell.extensions.dash-to-panel focus-highlight-color '#eeeeee'
+gsettings set org.gnome.shell.extensions.dash-to-panel group-apps true
+gsettings set org.gnome.shell.extensions.dash-to-panel isolate-workspaces true
+gsettings set org.gnome.shell.extensions.dash-to-panel location-clock 'STATUSRIGHT'
+gsettings set org.gnome.shell.extensions.dash-to-panel panel-size 48
+gsettings set org.gnome.shell.extensions.dash-to-panel show-activities-button false
+gsettings set org.gnome.shell.extensions.dash-to-panel show-appmenu true
+gsettings set org.gnome.shell.extensions.dash-to-panel showdesktop-button-width 20
+gsettings set org.gnome.shell.extensions.dash-to-panel show-showdesktop-button true
+gsettings set org.gnome.shell.extensions.dash-to-panel taskbar-position 'LEFTPANEL'
 ```
 
 * [Freon](https://extensions.gnome.org/extension/841/freon/)
