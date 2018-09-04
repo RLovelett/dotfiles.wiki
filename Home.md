@@ -64,6 +64,81 @@ gnomeshell-extension-manage --install --extension-id 945 --version 3.26 --user
 
 ```
 gnomeshell-extension-manage --install --extension-id 1160 --user
+org.gnome.shell.extensions.dash-to-dock :: activate-single-window :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: animate-show-apps :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: animation-time :: type d  = 0.20000000000000001
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-1 :: type as  = ['<Ctrl><Super>1']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-10 :: type as  = ['<Ctrl><Super>0']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-2 :: type as  = ['<Ctrl><Super>2']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-3 :: type as  = ['<Ctrl><Super>3']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-4 :: type as  = ['<Ctrl><Super>4']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-5 :: type as  = ['<Ctrl><Super>5']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-6 :: type as  = ['<Ctrl><Super>6']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-7 :: type as  = ['<Ctrl><Super>7']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-8 :: type as  = ['<Ctrl><Super>8']
+org.gnome.shell.extensions.dash-to-dock :: app-ctrl-hotkey-9 :: type as  = ['<Ctrl><Super>9']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-1 :: type as  = ['<Super>1']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-10 :: type as  = ['<Super>0']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-2 :: type as  = ['<Super>2']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-3 :: type as  = ['<Super>3']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-4 :: type as  = ['<Super>4']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-5 :: type as  = ['<Super>5']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-6 :: type as  = ['<Super>6']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-7 :: type as  = ['<Super>7']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-8 :: type as  = ['<Super>8']
+org.gnome.shell.extensions.dash-to-dock :: app-hotkey-9 :: type as  = ['<Super>9']
+org.gnome.shell.extensions.dash-to-dock :: apply-custom-theme :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-1 :: type as  = ['<Shift><Super>1']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-10 :: type as  = ['<Shift><Super>0']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-2 :: type as  = ['<Shift><Super>2']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-3 :: type as  = ['<Shift><Super>3']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-4 :: type as  = ['<Shift><Super>4']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-5 :: type as  = ['<Shift><Super>5']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-6 :: type as  = ['<Shift><Super>6']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-7 :: type as  = ['<Shift><Super>7']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-8 :: type as  = ['<Shift><Super>8']
+org.gnome.shell.extensions.dash-to-dock :: app-shift-hotkey-9 :: type as  = ['<Shift><Super>9']
+org.gnome.shell.extensions.dash-to-dock :: autohide :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: autohide-in-fullscreen :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: background-color :: type s  = '#ffffff'
+org.gnome.shell.extensions.dash-to-dock :: background-opacity :: type d  = 0.80000000000000004
+org.gnome.shell.extensions.dash-to-dock :: bolt-support :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: click-action :: enum 'skip' 'minimize' 'launch' 'cycle-windows' 'minimize-or-overview' 'previews' 'quit'  = 'previews'
+org.gnome.shell.extensions.dash-to-dock :: custom-background-color :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: customize-alphas :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: custom-theme-customize-running-dots :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: custom-theme-running-dots-border-color :: type s  = '#e95420'
+org.gnome.shell.extensions.dash-to-dock :: custom-theme-running-dots-border-width :: type i  = 0
+org.gnome.shell.extensions.dash-to-dock :: custom-theme-running-dots-color :: type s  = '#e95420'
+org.gnome.shell.extensions.dash-to-dock :: custom-theme-shrink :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: dash-max-icon-size :: type i  = 48
+org.gnome.shell.extensions.dash-to-dock :: dock-fixed :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: dock-position :: enum 'TOP' 'RIGHT' 'BOTTOM' 'LEFT'  = 'LEFT'
+org.gnome.shell.extensions.dash-to-dock :: extend-height :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: force-straight-corner :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: height-fraction :: type d  = 0.90000000000000002
+org.gnome.shell.extensions.dash-to-dock :: hide-delay :: type d  = 0.20000000000000001
+org.gnome.shell.extensions.dash-to-dock :: hot-keys :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: hotkeys-overlay :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: hotkeys-show-dock :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: icon-size-fixed :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: intellihide :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: intellihide-mode :: enum 'ALL_WINDOWS' 'FOCUS_APPLICATION_WINDOWS' 'MAXIMIZED_WINDOWS'  = 'ALL_WINDOWS'
+org.gnome.shell.extensions.dash-to-dock :: isolate-monitors :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: isolate-workspaces :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: max-alpha :: type d  = 0.80000000000000004
+org.gnome.shell.extensions.dash-to-dock :: middle-click-action :: enum 'skip' 'minimize' 'launch' 'cycle-windows' 'minimize-or-overview' 'previews' 'quit'  = 'launch'
+org.gnome.shell.extensions.dash-to-dock :: min-alpha :: type d  = 0.20000000000000001
+org.gnome.shell.extensions.dash-to-dock :: minimize-shift :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: multi-monitor :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: preferred-monitor :: type i  = -1
+org.gnome.shell.extensions.dash-to-dock :: pressure-threshold :: type d  = 100.0
+org.gnome.shell.extensions.dash-to-dock :: require-pressure-to-show :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: running-indicator-dominant-color :: type b  = false
+org.gnome.shell.extensions.dash-to-dock :: running-indicator-style :: enum 'DEFAULT' 'DOTS' 'SQUARES' 'DASHES' 'SEGMENTED' 'SOLID' 'CILIORA' 'METRO'  = 'DOTS'
+org.gnome.shell.extensions.dash-to-dock :: scroll-action :: enum 'do-nothing' 'cycle-windows' 'switch-workspace'  = 'switch-workspace'
+org.gnome.shell.extensions.dash-to-dock :: scroll-switch-workspace :: type b  = true
+org.gnome.shell.extensions.dash-to-dock :: shift-click-action :: enum 'skip' 'minim
 ```
 
 * [Freon](https://extensions.gnome.org/extension/841/freon/)
