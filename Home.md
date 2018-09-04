@@ -104,6 +104,16 @@ gnomeshell-extension-manage --install --extension-id 841 --user
 gnomeshell-extension-manage --install --extension-id 921 --user
 sudo cp $HOME/.local/share/gnome-shell/extensions/multi-monitors-add-on@spin83/schemas/org.gnome.shell.extensions.multi-monitors-add-on.gschema.xml /usr/share/glib-2.0/schemas
 sudo glib-compile-schemas /usr/share/glib-2.0/schemas
+
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-date-time false
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on transfer-indicators @a{si} {}
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-app-menu false
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on thumbnails-on-left-side true
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on available-indicators @as []
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-panel false
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-activities false
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-thumbnails-slider true
+gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-indicator false
 ```
 
 [[images/multi-monitor-settings.png]]
