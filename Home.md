@@ -36,10 +36,12 @@ gsettings set org.gnome.desktop.wm.preferences theme "Mist-fork"
 [Credit](https://github.com/adobe-fonts/source-code-pro/issues/17#issuecomment-233178247)
 
 ```bash
-[ -d /usr/share/fonts/opentype ] || sudo mkdir /usr/share/fonts/opentype
-sudo git clone --depth 1 --branch release https://github.com/adobe-fonts/source-sans-pro.git /usr/share/font/opentype/ssp
-sudo git clone --depth 1 --branch release https://github.com/adobe-fonts/source-code-pro.git /usr/share/font/opentype/scp
-sudo fc-cache -f -v
+[ -d $HOME/.local/share/fonts ] || mkdir -p $HOME/.local/share/fonts
+git clone --depth 1 --branch master https://github.com/powerline/fonts.git $HOME/.local/share/fonts/powerline
+git clone --depth 1 --branch release https://github.com/adobe-fonts/source-sans-pro.git $HOME/.local/share/fonts/ssp
+git clone --depth 1 --branch release https://github.com/adobe-fonts/source-code-pro.git $HOME/.local/share/fonts/scp
+$HOME/.local/share/fonts/powerline/install.sh
+fc-cache -f -v
 gsettings set org.gnome.desktop.interface document-font-name "Source Sans Pro 11"
 gsettings set org.gnome.desktop.interface font-name "Source Sans Pro 11"
 gsettings set org.gnome.desktop.interface monospace-font-name "Source Code Pro for Powerline 13"
