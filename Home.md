@@ -25,7 +25,7 @@ git clone https://github.com/keeferrourke/la-capitaine-icon-theme.git $HOME/.ico
 git clone https://github.com/Optixal/Mist-theme.git $HOME/.themes/Mist-git
 git clone https://github.com/EliverLara/Nordic.git $HOME/.themes/Nordic-git
 ln -s $HOME/.themes/Mist-git/Mist $HOME/.themes/Mist
-ln -s $HOME/.themes/Nordic/Nordic $HOME/.themes/Nordic
+ln -s $HOME/.themes/Nordic/Nordic-git $HOME/.themes/Nordic
 sudo apt install -y arc-theme
 ## It is probably really this theme? https://github.com/NicoHood/arc-theme
 gsettings set org.gnome.desktop.interface gtk-theme "Arc"
