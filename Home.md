@@ -1,4 +1,4 @@
-# Ubuntu 18.04
+# Ubuntu 18.04 / Fedora 29
 
 1. `sudo` without password
 2. ZSH
