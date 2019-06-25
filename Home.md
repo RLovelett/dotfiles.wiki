@@ -19,6 +19,13 @@ $ sudo visudo
 rlovelett ALL=(ALL) NOPASSWD:ALL
 ```
 
+## 2. ZSH
+
+```bash
+$ sudo dnf install -y zsh util-linux-user
+$ chsh --shell /bin/zsh
+```
+
 ## 3. YubiKey
 
 ```bash
