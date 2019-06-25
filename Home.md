@@ -108,19 +108,19 @@ sudo chmod +x /usr/local/bin/gnomeshell-extension-manage
 * [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 517 --version 3.26 --user
+gnomeshell-extension-manage --install --extension-id 517 --version latest --user
 ```
 
 * [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 945 --version 3.26 --user
+gnomeshell-extension-manage --install --extension-id 945 --version latest --user
 ```
 
 * [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 1160 --user
+gnomeshell-extension-manage --install --extension-id 1160 --version latest --user
 sudo cp $HOME/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com/schemas/org.gnome.shell.extensions.dash-to-panel.gschema.xml /usr/share/glib-2.0/schemas
 sudo glib-compile-schemas /usr/share/glib-2.0/schemas
 
