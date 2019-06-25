@@ -28,7 +28,7 @@ $ chsh --shell /bin/zsh
 
 ## 3. YubiKey
 
-Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively)
+Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively) and ["Using YubiKey Neo as Gpg Smartcard for SSH Authentication"](http://stafwag.github.io/blog/blog/2015/06/16/using-yubikey-neo-as-gpg-smartcard-for-ssh-authentication/)
 
 ```bash
 $ sudo dnf install pcsc-tools opensc pcsc-lite-ccid
