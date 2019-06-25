@@ -11,6 +11,14 @@
 9. Fonts
 10. GNOME Extensions
 
+## 1. `sudo` without password
+
+```bash
+$ sudo visudo
+## Allow rlovelett to run ALL commands without a password
+rlovelett ALL=(ALL) NOPASSWD:ALL
+```
+
 ## 3. YubiKey
 
 ```bash
