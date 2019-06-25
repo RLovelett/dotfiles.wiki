@@ -28,6 +28,14 @@ $ chsh --shell /bin/zsh
 
 ## 3. YubiKey
 
+[Disable keyring daemon components](https://wiki.archlinux.org/index.php/GNOME/Keyring#Disable_keyring_daemon_components)
+
+> 
+
+```bash
+$ echo "GSM_SKIP_SSH_AGENT_WORKAROUND DEFAULT=1" >> $HOME/.pam_environment
+```
+
 Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively) and ["Using YubiKey Neo as Gpg Smartcard for SSH Authentication"](http://stafwag.github.io/blog/blog/2015/06/16/using-yubikey-neo-as-gpg-smartcard-for-ssh-authentication/)
 
 ```bash
