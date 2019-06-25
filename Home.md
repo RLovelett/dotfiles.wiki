@@ -28,6 +28,16 @@ $ chsh --shell /bin/zsh
 
 ## 3. YubiKey
 
+Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively)
+
+```bash
+$ sudo dnf install -y gnupg2
+$ mkdir -p $HOME/.config/systemd/user
+$ cp /usr/share/doc/gnupg2/examples/systemd-user/*.{socket,service} $HOME/.config/systemd/user
+$ systemctl --user daemon-reload
+$ systemctl --user enable --now dirmngr.socket gpg-agent-browser.socket gpg-agent.socket gpg-agent-ssh.socket
+```
+
 ```bash
 sudo apt install -y scdaemon
 ```
