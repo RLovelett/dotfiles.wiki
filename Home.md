@@ -31,6 +31,7 @@ $ chsh --shell /bin/zsh
 Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively)
 
 ```bash
+$ sudo dnf install pcsc-tools opensc pcsc-lite-ccid
 $ sudo dnf install -y gnupg2
 $ mkdir -p $HOME/.config/systemd/user
 $ cp /usr/share/doc/gnupg2/examples/systemd-user/*.{socket,service} $HOME/.config/systemd/user
