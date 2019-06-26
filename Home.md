@@ -55,6 +55,8 @@ sudo apt install -y scdaemon
 
 ### Fedora
 
+https://drasite.com/flat-remix
+
 ```bash
 $ sudo dnf install -y arc-theme gnome-tweak-tool
 ```
