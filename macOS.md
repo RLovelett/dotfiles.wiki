@@ -38,3 +38,9 @@ $ cp $HOME/Source/source-sans-pro/TTF/*.ttf $HOME/Library/Fonts
 $ git clone --depth 1 --branch release https://github.com/adobe-fonts/source-code-pro.git $HOME/Source/source-code-pro
 $ cp $HOME/Source/source-code-pro/TTF/*.ttf $HOME/Library/Fonts
 ```
+
+## 5. iTerm 2
+
+As of iTerm2 3.3 (and later). Look in Preferences (`⌘+,`) → General (tab) → Preferences (sub-tab). At the bottom of the panel, there is a setting `Load preferences from a custom folder or URL:`.
+
+https://stackoverflow.com/a/23356086/247730
