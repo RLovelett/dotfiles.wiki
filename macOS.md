@@ -52,3 +52,20 @@ brew cask install font-sourcecodepro-nerd-font
 As of iTerm2 3.3 (and later). Look in Preferences (`⌘+,`) → General (tab) → Preferences (sub-tab). At the bottom of the panel, there is a setting `Load preferences from a custom folder or URL:`.
 
 https://stackoverflow.com/a/23356086/247730
+
+## 6. SSH Reuse Connections
+
+[Speed Up SSH by Reusing Connections](https://puppet.com/blog/speed-up-ssh-by-reusing-connections/)
+
+```text
+Host 192.168.*
+  ForwardAgent yes
+  ControlMaster auto
+  ControlPath ~/.ssh/sockets/%r@%h-%p
+  ControlPersist 600
+```
+
+```bash
+mkdir -p $HOME/.ssh/sockets
+chmod 0750 $HOME/.ssh/sockets
+```
