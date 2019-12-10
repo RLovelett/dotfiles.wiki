@@ -39,6 +39,14 @@ $ git clone --depth 1 --branch release https://github.com/adobe-fonts/source-cod
 $ cp $HOME/Source/source-code-pro/TTF/*.ttf $HOME/Library/Fonts
 ```
 
+Alternative
+
+```bash
+brew tap homebrew/cask-fonts
+brew cask install font-meslo-nerd-font
+brew cask install font-sourcecodepro-nerd-font
+```
+
 ## 5. iTerm 2
 
 As of iTerm2 3.3 (and later). Look in Preferences (`⌘+,`) → General (tab) → Preferences (sub-tab). At the bottom of the panel, there is a setting `Load preferences from a custom folder or URL:`.
