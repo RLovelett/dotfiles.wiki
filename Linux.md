@@ -14,9 +14,8 @@
 ## 1. `sudo` without password
 
 ```bash
-$ sudo visudo
 ## Allow rlovelett to run ALL commands without a password
-rlovelett ALL=(ALL) NOPASSWD:ALL
+$ echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo EDITOR='tee -a' visudo
 ```
 
 ## 2. ZSH
