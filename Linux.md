@@ -27,6 +27,20 @@ $ chsh --shell /bin/zsh
 
 ## 3. YubiKey
 
+### Fedora
+
+```bash
+$ sudo dnf install -y pcsc-tools opensc pcsc-lite-ccid gnupg2
+```
+
+### Ubuntu
+
+```bash
+$ sudo apt install -y scdaemon gnupg2 pcsc-tools opensc
+```
+
+### All
+
 [Disable keyring daemon components](https://wiki.archlinux.org/index.php/GNOME/Keyring#Disable_keyring_daemon_components)
 
 > 
@@ -38,16 +52,10 @@ $ echo "GSM_SKIP_SSH_AGENT_WORKAROUND DEFAULT=1" >> $HOME/.pam_environment
 Steps are lifted from here: ["Using `gpg-agent` Effectively"](https://eklitzke.org/using-gpg-agent-effectively) and ["Using YubiKey Neo as Gpg Smartcard for SSH Authentication"](http://stafwag.github.io/blog/blog/2015/06/16/using-yubikey-neo-as-gpg-smartcard-for-ssh-authentication/)
 
 ```bash
-$ sudo dnf install pcsc-tools opensc pcsc-lite-ccid
-$ sudo dnf install -y gnupg2
 $ mkdir -p $HOME/.config/systemd/user
 $ cp /usr/share/doc/gnupg2/examples/systemd-user/*.{socket,service} $HOME/.config/systemd/user
 $ systemctl --user daemon-reload
 $ systemctl --user enable --now dirmngr.socket gpg-agent-browser.socket gpg-agent.socket gpg-agent-ssh.socket
-```
-
-```bash
-sudo apt install -y scdaemon
 ```
 
 ## 8. GNOME Themes
