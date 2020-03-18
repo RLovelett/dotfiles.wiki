@@ -99,11 +99,14 @@ gsettings set org.gnome.desktop.wm.preferences theme "Mist-fork"
 git clone --depth 1 --branch master https://github.com/powerline/fonts.git $HOME/.local/share/fonts/powerline
 git clone --depth 1 --branch release https://github.com/adobe-fonts/source-sans-pro.git $HOME/.local/share/fonts/ssp
 git clone --depth 1 --branch release https://github.com/adobe-fonts/source-code-pro.git $HOME/.local/share/fonts/scp
+[ -d $HOME/Source ] || mkdir -p $HOME/Source
+git clone --depth 1 --branch master https://github.com/ryanoasis/nerd-fonts.git $HOME/Source/nerd-fonts
+$HOME/Source/nerd-fonts/install.sh "SourceCodePro"
 $HOME/.local/share/fonts/powerline/install.sh
 fc-cache -f -v
 gsettings set org.gnome.desktop.interface document-font-name "Source Sans Pro 11"
 gsettings set org.gnome.desktop.interface font-name "Source Sans Pro 11"
-gsettings set org.gnome.desktop.interface monospace-font-name "Source Code Pro for Powerline 13"
+gsettings set org.gnome.desktop.interface monospace-font-name "SauceCodePro Nerd Font 13"
 gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Semi-Bold 11"
 ```
 
