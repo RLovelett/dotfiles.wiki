@@ -68,6 +68,12 @@ $ systemctl --user daemon-reload
 $ systemctl --user enable --now dirmngr.socket gpg-agent-browser.socket gpg-agent.socket gpg-agent-ssh.socket
 ```
 
+```bash
+$ gpg2 --card-edit
+$ fetch
+$ quit
+```
+
 ## 8. GNOME Themes
 
 ### Fedora
