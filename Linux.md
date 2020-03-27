@@ -11,6 +11,16 @@
 9. Fonts
 10. GNOME Extensions
 
+## 0. SSH
+
+```
+mkdir -p $HOME/.ssh/sockets
+Host 192.168.*.* *.local *.lovelett.me
+  ControlMaster auto
+  ControlPath ~/.ssh/sockets/%r@%h-%p
+  ControlPersist 600
+```
+
 ## 0. Vim
 
 ```bash
