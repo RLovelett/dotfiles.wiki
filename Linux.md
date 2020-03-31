@@ -91,13 +91,19 @@ $ quit
 https://drasite.com/flat-remix
 
 ```bash
-$ sudo dnf install -y arc-theme gnome-tweak-tool
+$ sudo dnf install -y gnome-tweak-tool
 ```
 
 ### Ubuntu
 
 ```bash
-$ sudo apt install -y arc-theme
+$ sudo apt install -y git autogen dh-autoreconf automake pkgconf sassc optipng inkscape libgtk-3-dev libcanberra-gtk-module gtk2-engines-murrine
+$ mkdir $HOME/Source
+$ cd $HOME/Source
+$ git clone https://github.com/jnsh/arc-theme --depth 1
+$ cd arc-theme
+$ ./autogen.sh --disable-cinnamon --prefix=$HOME/.local
+$ make install
 ```
 
 ```
