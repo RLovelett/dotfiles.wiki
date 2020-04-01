@@ -84,6 +84,13 @@ $ fetch
 $ quit
 ```
 
+## 4. Antigen
+
+```bash
+$ cd $HOME
+$ git clone https://github.com/zsh-users/antigen.git .antigen
+```
+
 ## 8. GNOME Themes
 
 ### Fedora
