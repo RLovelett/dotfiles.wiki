@@ -105,10 +105,19 @@ https://drasite.com/flat-remix
 $ sudo dnf install -y gnome-tweak-tool
 ```
 
+### Fedora
+
+```bash
+sudo dnf install -y git autogen dh-autoreconf automake pkgconf sassc optipng inkscape gtk3-devel libcanberra-gtk3 gtk-murrine-engine
+```
+
 ### Ubuntu
 
 ```bash
 $ sudo apt install -y git autogen dh-autoreconf automake pkgconf sassc optipng inkscape libgtk-3-dev libcanberra-gtk-module gtk2-engines-murrine
+```
+
+```bash
 $ mkdir $HOME/Source
 $ cd $HOME/Source
 $ git clone https://github.com/jnsh/arc-theme --depth 1
