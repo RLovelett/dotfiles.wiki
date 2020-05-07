@@ -165,8 +165,8 @@ gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Se
 [Install a script to help install GNOME Extensions from Terminal.](http://bernaerts.dyndns.org/linux/76-gnome/345-gnome-shell-install-remove-extension-command-line-script)
 
 ```
-sudo wget -O /usr/local/bin/gnomeshell-extension-manage "https://raw.githubusercontent.com/NicolasBernaerts/ubuntu-scripts/master/ubuntugnome/gnomeshell-extension-manage"
-sudo chmod +x /usr/local/bin/gnomeshell-extension-manage
+wget -O $HOME/.local/bin/gnomeshell-extension-manage "https://raw.githubusercontent.com/NicolasBernaerts/ubuntu-scripts/master/ubuntugnome/gnomeshell-extension-manage"
+chmod +x $HOME/.local/bin/gnomeshell-extension-manage
 ```
 
 * [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
