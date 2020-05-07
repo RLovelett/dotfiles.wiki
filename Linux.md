@@ -15,10 +15,13 @@
 
 ```
 mkdir -p $HOME/.ssh/sockets
+tee "$HOME/.ssh/config" > /dev/null <<'EOF'
 Host 192.168.*.* *.local *.lovelett.me
   ControlMaster auto
   ControlPath ~/.ssh/sockets/%r@%h-%p
   ControlPersist 600
+EOF
+chmod 0600 $HOME/.ssh/config
 ```
 
 ## 0. Vim
