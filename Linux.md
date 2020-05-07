@@ -67,6 +67,7 @@ $ sudo apt install -y scdaemon gnupg2 pcsc-tools opensc
 > 
 
 ```bash
+$ mkdir -p $HOME/.config/autostart
 $ cp /etc/xdg/autostart/gnome-keyring-ssh.desktop $HOME/.config/autostart
 $ echo "Hidden=true" >> $HOME/.config/autostart/gnome-keyring-ssh.desktop
 $ echo "GSM_SKIP_SSH_AGENT_WORKAROUND DEFAULT=1" >> $HOME/.pam_environment
