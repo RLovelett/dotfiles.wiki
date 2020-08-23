@@ -43,8 +43,8 @@ Alternative
 
 ```bash
 brew tap homebrew/cask-fonts
-brew cask install font-meslo-nerd-font
-brew cask install font-sourcecodepro-nerd-font
+brew cask install font-meslo-lg-nerd-font
+brew cask install font-saucecodepro-nerd-font
 ```
 
 ## 5. iTerm 2
