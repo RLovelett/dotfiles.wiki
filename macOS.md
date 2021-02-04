@@ -1,9 +1,10 @@
 # macOS Mojave
 
 1. `sudo` without password
-2. ZSH
-3. Antigen
-4. Fonts
+2. GPG
+3. ZSH
+4. Antigen
+5. Fonts
 6. iTerm2
 
 ## 1. `sudo` without password
@@ -11,6 +12,15 @@
 ```bash
 ## Allow rlovelett to run ALL commands without a password
 $ echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo EDITOR='tee -a' visudo
+```
+
+## 2. GnuPG - GNU Privacy Guard
+
+```
+$ brew install gnupg pinentry-mac
+$ vi ~/.gnupg/gpg-agent.conf
+pinentry-program /usr/local/bin/pinentry-mac
+enable-ssh-support
 ```
 
 ## 2. ZSH
