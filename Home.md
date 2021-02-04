@@ -3,3 +3,4 @@
 * [Which distributions have $HOME/.local/bin in $PATH?](https://unix.stackexchange.com/questions/316765/which-distributions-have-home-local-bin-in-path)
 * [Where should a local executable be placed?](https://unix.stackexchange.com/questions/36871/where-should-a-local-executable-be-placed)
 * [Stick with security: YubiKey, SSH, GnuPG, macOS](https://evilmartians.com/chronicles/stick-with-security-yubikey-ssh-gnupg-macos)
+* [Securing My Digital Life: GPG, Yubikey, & SSH on macOS](https://medium.com/@ahawkins/securing-my-digital-life-gpg-yubikey-ssh-on-macos-5f115cb01266)
