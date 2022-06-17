@@ -133,16 +133,15 @@ $ chmod +x $HOME/.local/bin/gnome-shell-extension-installer
 gnome-shell-extension-installer 517
 ```
 
-## [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
-
-```
-gnomeshell-extension-manage --install --extension-id 945 --version latest --user
-```
-
 ## [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 1160 --version latest --user
+gnome-shell-extension-installer 1160
+```
+
+### Configure
+
+```
 sudo cp $HOME/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com/schemas/org.gnome.shell.extensions.dash-to-panel.gschema.xml /usr/share/glib-2.0/schemas
 sudo glib-compile-schemas /usr/share/glib-2.0/schemas
 
