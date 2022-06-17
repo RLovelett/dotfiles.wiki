@@ -27,7 +27,7 @@ chmod 0600 $HOME/.ssh/config
 ## 0. Vim
 
 ```bash
-$ sudo apt install -y vim
+$ sudo dnf install -y vim neovim
 $ sudo update-alternatives --install /usr/bin/editor editor /usr/bin/vim 100
 $ sudo update-alternatives --config editor
 ```
