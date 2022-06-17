@@ -168,16 +168,15 @@ gsettings set org.gnome.shell.extensions.dash-to-panel show-showdesktop-button t
 gsettings set org.gnome.shell.extensions.dash-to-panel taskbar-position 'LEFTPANEL'
 ```
 
-## [Freon](https://extensions.gnome.org/extension/841/freon/)
-
-```
-gnomeshell-extension-manage --install --extension-id 841 --user
-```
-
 ## [Multi-Monitors Add-on](https://extensions.gnome.org/extension/921/multi-monitors-add-on/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 921 --user
+gnome-shell-extension-installer 921
+```
+
+### Configure
+
+```
 sudo cp $HOME/.local/share/gnome-shell/extensions/multi-monitors-add-on@spin83/schemas/org.gnome.shell.extensions.multi-monitors-add-on.gschema.xml /usr/share/glib-2.0/schemas
 sudo glib-compile-schemas /usr/share/glib-2.0/schemas
 
@@ -195,7 +194,7 @@ gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-indicator fa
 ## [User Themes](https://extensions.gnome.org/extension/19/user-themes/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 19 --user
+gnome-shell-extension-installer 19
 ```
 
 ## Links
