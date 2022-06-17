@@ -192,13 +192,7 @@ gsettings set org.gnome.shell.extensions.multi-monitors-add-on show-indicator fa
 
 [[images/multi-monitor-settings.png]]
 
-* [Sound Input & Output Device Chooser](https://extensions.gnome.org/extension/906/sound-output-device-chooser/)
-
-```
-gnomeshell-extension-manage --install --extension-id 906 --version 3.22 --user
-```
-
-* [User Themes](https://extensions.gnome.org/extension/19/user-themes/)
+## [User Themes](https://extensions.gnome.org/extension/19/user-themes/)
 
 ```
 gnomeshell-extension-manage --install --extension-id 19 --user
