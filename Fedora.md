@@ -89,49 +89,22 @@ $ cd $HOME
 $ git clone https://github.com/zsh-users/antigen.git .antigen
 ```
 
-## 8. GNOME Themes
+## 8. GNOME Themes (Darcula)
 
-### Fedora
+https://draculatheme.com/gtk
+https://github.com/dracula/gtk/issues/191
+https://github.com/vinceliuice/Tela-circle-icon-theme
 
-https://drasite.com/flat-remix
-
-```bash
-$ sudo dnf install -y gnome-tweak-tool
-```
-
-### Fedora
 
 ```bash
-sudo dnf install -y git autogen dh-autoreconf automake pkgconf sassc optipng inkscape gtk3-devel libcanberra-gtk3 gtk-murrine-engine
-```
-
-### Ubuntu
-
-```bash
-$ sudo apt install -y git autogen dh-autoreconf automake pkgconf sassc optipng inkscape libgtk-3-dev libcanberra-gtk-module gtk2-engines-murrine
-```
-
-```bash
-$ mkdir $HOME/Source
-$ cd $HOME/Source
-$ git clone https://github.com/jnsh/arc-theme --depth 1
-$ cd arc-theme
-$ ./autogen.sh --disable-cinnamon --prefix=$HOME/.local
-$ make install
-```
-
-```
-mkdir -p $HOME/.icons $HOME/.themes
-git clone https://github.com/keeferrourke/la-capitaine-icon-theme.git $HOME/.icons/la-capitaine-icon-theme
-git clone https://github.com/Optixal/Mist-theme.git $HOME/.themes/Mist-git
-git clone https://github.com/EliverLara/Nordic.git $HOME/.themes/Nordic-git
-ln -s $HOME/.themes/Mist-git/Mist $HOME/.themes/Mist
-ln -s $HOME/.themes/Nordic-git $HOME/.themes/Nordic
-
-## It is probably really this theme? https://github.com/NicoHood/arc-theme
-gsettings set org.gnome.desktop.interface gtk-theme "Arc"
-gsettings set org.gnome.desktop.interface icon-theme "la-capitaine-icon-theme"
-gsettings set org.gnome.desktop.wm.preferences theme "Mist-fork"
+$ mkdir -p $HOME/{.themes,.icons}
+$ git clone https://github.com/dracula/gtk.git $HOME/.themes/Dracula
+$ git clone https://github.com/vinceliuice/Tela-circle-icon-theme.git $HOME/.icons/Tela-circle-icon-theme
+$ $HOME/.icons/Tela-circle-icon-theme/install.sh dracula
+## Activate themes
+gsettings set org.gnome.desktop.interface gtk-theme "Dracula"
+gsettings set org.gnome.desktop.wm.preferences theme "Dracula"
+gsettings set org.gnome.desktop.interface icon-theme "Tela-circle-dracula"
 ```
 
 ## 9. Fonts
