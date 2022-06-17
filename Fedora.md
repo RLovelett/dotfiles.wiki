@@ -1,17 +1,4 @@
-# Table of Contents
-
-1. `sudo` without password
-2. ZSH
-3. YubiKey
-4. Antigen
-5. Powerline
-6. Tilix and Nord
-7. U2F Firefox
-8. Themes
-9. Fonts
-10. GNOME Extensions
-
-## 0. SSH
+# SSH
 
 ```
 mkdir -p $HOME/.ssh/sockets
@@ -24,7 +11,7 @@ EOF
 chmod 0600 $HOME/.ssh/config
 ```
 
-## 0. Vim
+# Vim and NeoVim
 
 ```bash
 $ sudo dnf install -y vim neovim
@@ -32,21 +19,21 @@ $ sudo update-alternatives --install /usr/bin/editor editor /usr/bin/vim 100
 $ sudo update-alternatives --config editor
 ```
 
-## 1. `sudo` without password
+# `sudo` without password
 
 ```bash
 ## Allow rlovelett to run ALL commands without a password
 $ echo "$USER ALL=(ALL) NOPASSWD:ALL" | sudo EDITOR='tee -a' visudo
 ```
 
-## 2. ZSH
+# ZSH
 
 ```bash
 $ sudo dnf install -y zsh util-linux-user
 $ chsh --shell /bin/zsh
 ```
 
-## 3. YubiKey
+# YubiKey
 
 ```bash
 $ sudo dnf install -y pcsc-tools opensc pcsc-lite-ccid gnupg2
@@ -82,7 +69,7 @@ $ fetch
 $ quit
 ```
 
-## 8. GNOME Themes (Darcula)
+# GNOME Themes (Darcula)
 
 * https://draculatheme.com/gtk
 * https://github.com/dracula/gtk/issues/191
@@ -100,7 +87,7 @@ gsettings set org.gnome.desktop.wm.preferences theme "Dracula"
 gsettings set org.gnome.desktop.interface icon-theme "Tela-circle-dracula"
 ```
 
-## 9. Fonts
+# Fonts
 
 [Credit](https://github.com/adobe-fonts/source-code-pro/issues/17#issuecomment-233178247)
 
@@ -120,7 +107,7 @@ gsettings set org.gnome.desktop.interface monospace-font-name "SauceCodePro Nerd
 gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans 3 Bold 11"
 ```
 
-## 10. GNOME Extensions
+# GNOME Extensions
 
 [Install a script to help install GNOME Extensions from Terminal.](http://bernaerts.dyndns.org/linux/76-gnome/345-gnome-shell-install-remove-extension-command-line-script)
 
@@ -207,11 +194,11 @@ gnomeshell-extension-manage --install --extension-id 906 --version 3.22 --user
 gnomeshell-extension-manage --install --extension-id 19 --user
 ```
 
-### Links
+## Links
 
 [Where can I get a list of SCHEMA / PATH / KEY to use with gsettings?](https://askubuntu.com/questions/155305/where-can-i-get-a-list-of-schema-path-key-to-use-with-gsettings)
 
-### Scripts
+## Scripts
 
 ```bash
 #!/bin/bash
