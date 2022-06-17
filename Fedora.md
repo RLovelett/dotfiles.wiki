@@ -52,7 +52,7 @@ $ chsh --shell /bin/zsh
 $ sudo dnf install -y pcsc-tools opensc pcsc-lite-ccid gnupg2
 ```
 
-[[Bug 1893131](https://bugzilla.redhat.com/show_bug.cgi?id=1893131) - gpg + yubikey is broken in Fedora Silverblue](https://bugzilla.redhat.com/show_bug.cgi?id=1893131)
+[Bug 1893131](https://bugzilla.redhat.com/show_bug.cgi?id=1893131) - gpg + yubikey is broken in Fedora Silverblue
 
 ### All
 
