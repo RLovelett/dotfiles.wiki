@@ -114,10 +114,10 @@ git clone --depth 1 --branch master https://github.com/ryanoasis/nerd-fonts.git 
 $HOME/Source/nerd-fonts/install.sh "SourceCodePro"
 $HOME/.local/share/fonts/powerline/install.sh
 fc-cache -f -v
-gsettings set org.gnome.desktop.interface document-font-name "Source Sans Pro 11"
-gsettings set org.gnome.desktop.interface font-name "Source Sans Pro 11"
-gsettings set org.gnome.desktop.interface monospace-font-name "SauceCodePro Nerd Font 13"
-gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans Pro Semi-Bold 11"
+gsettings set org.gnome.desktop.interface document-font-name "Source Sans 3 11"
+gsettings set org.gnome.desktop.interface font-name "Source Sans 3 11"
+gsettings set org.gnome.desktop.interface monospace-font-name "SauceCodePro Nerd Font 11"
+gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans 3 Bold 11"
 ```
 
 ## 10. GNOME Extensions
