@@ -3,7 +3,7 @@
 ```
 mkdir -p $HOME/.ssh/sockets
 tee "$HOME/.ssh/config" > /dev/null <<'EOF'
-Host 192.168.*.* *.local *.lovelett.me
+Host 192.168.*.* *.local *.lan.lovelett.me *.lovelett.me
   ControlMaster auto
   ControlPath ~/.ssh/sockets/%r@%h-%p
   ControlPersist 600
