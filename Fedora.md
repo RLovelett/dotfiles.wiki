@@ -1,4 +1,4 @@
-# Ubuntu 20.04 / Fedora 32
+# Table of Contents
 
 1. `sudo` without password
 2. ZSH
