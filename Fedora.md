@@ -69,6 +69,14 @@ $ fetch
 $ quit
 ```
 
+# Tilix
+
+```bash
+$ sudo dnf install -y tilix
+$ mkdir -p $HOME/.config/tilix/schemes
+$ curl -o $HOME/.config/tilix/schemes/Dracula.json https://raw.githubusercontent.com/dracula/tilix/master/Dracula.json
+```
+
 # GNOME Themes (Darcula)
 
 * https://draculatheme.com/gtk
