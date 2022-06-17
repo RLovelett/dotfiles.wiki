@@ -117,26 +117,29 @@ gsettings set org.gnome.desktop.wm.preferences titlebar-font "Source Sans 3 Bold
 
 # GNOME Extensions
 
-[Install a script to help install GNOME Extensions from Terminal.](http://bernaerts.dyndns.org/linux/76-gnome/345-gnome-shell-install-remove-extension-command-line-script)
+## Install `gnome-shell-extension-installer`
+
+* Deprecated: [Install a script to help install GNOME Extensions from Terminal.](http://bernaerts.dyndns.org/linux/76-gnome/345-gnome-shell-install-remove-extension-command-line-script)
 
 ```
-wget -O $HOME/.local/bin/gnomeshell-extension-manage "https://raw.githubusercontent.com/NicolasBernaerts/ubuntu-scripts/master/ubuntugnome/gnomeshell-extension-manage"
-chmod +x $HOME/.local/bin/gnomeshell-extension-manage
+$ mkdir -p $HOME/.local/bin
+$ curl -o $HOME/.local/bin/gnome-shell-extension-installer "https://raw.githubusercontent.com/brunelli/gnome-shell-extension-installer/master/gnome-shell-extension-installer"
+$ chmod +x $HOME/.local/bin/gnome-shell-extension-installer
 ```
 
-* [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
+## [Caffeine](https://extensions.gnome.org/extension/517/caffeine/)
 
 ```
-gnomeshell-extension-manage --install --extension-id 517 --version latest --user
+gnome-shell-extension-installer 517
 ```
 
-* [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
+## [CPU Power Manager](https://extensions.gnome.org/extension/945/cpu-power-manager/)
 
 ```
 gnomeshell-extension-manage --install --extension-id 945 --version latest --user
 ```
 
-* [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
+## [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
 
 ```
 gnomeshell-extension-manage --install --extension-id 1160 --version latest --user
@@ -166,13 +169,13 @@ gsettings set org.gnome.shell.extensions.dash-to-panel show-showdesktop-button t
 gsettings set org.gnome.shell.extensions.dash-to-panel taskbar-position 'LEFTPANEL'
 ```
 
-* [Freon](https://extensions.gnome.org/extension/841/freon/)
+## [Freon](https://extensions.gnome.org/extension/841/freon/)
 
 ```
 gnomeshell-extension-manage --install --extension-id 841 --user
 ```
 
-* [Multi-Monitors Add-on](https://extensions.gnome.org/extension/921/multi-monitors-add-on/)
+## [Multi-Monitors Add-on](https://extensions.gnome.org/extension/921/multi-monitors-add-on/)
 
 ```
 gnomeshell-extension-manage --install --extension-id 921 --user
