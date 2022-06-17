@@ -48,17 +48,11 @@ $ chsh --shell /bin/zsh
 
 ## 3. YubiKey
 
-### Fedora
-
 ```bash
 $ sudo dnf install -y pcsc-tools opensc pcsc-lite-ccid gnupg2
 ```
 
-### Ubuntu
-
-```bash
-$ sudo apt install -y scdaemon gnupg2 pcsc-tools opensc
-```
+[[Bug 1893131](https://bugzilla.redhat.com/show_bug.cgi?id=1893131) - gpg + yubikey is broken in Fedora Silverblue](https://bugzilla.redhat.com/show_bug.cgi?id=1893131)
 
 ### All
 
