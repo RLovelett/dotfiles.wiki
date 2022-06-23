@@ -23,6 +23,76 @@ pinentry-program /usr/local/bin/pinentry-mac
 enable-ssh-support
 ```
 
+```
+cat << EOF > $HOME/Library/LaunchAgents/sh.brew.gnupg.gpg-agent.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- man launchd -->
+	<!-- Set the name of the Launchd task -->
+	<key>Label</key>
+	<string>sh.brew.gnupg.gpg-agent</string>
+	<!-- Set a command to run and its arguments -->
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/gpgconf</string>
+		<string>--launch</string>
+		<string>gpg-agent</string>
+	</array>
+	<!-- Tells the task to run once the XML is loaded -->
+	<key>RunAtLoad</key>
+	<true />
+	<!-- <key>Sockets</key>
+	<dict>
+		<key>Listeners</key>
+		<dict>
+			<key>SecureSocketWithKey</key>
+			<string>SSH_AUTH_SOCK</string>
+		</dict>
+	</dict>
+	<key>EnableTransactions</key>
+	<true/> -->
+</dict>
+</plist>
+EOF
+```
+
+```
+launchctl load -F $HOME/Library/LaunchAgents/sh.brew.gnupg.gpg-agent.plist
+launchctl list | grep gpg-agent
+```
+
+```
+cat << EOF > $HOME/Library/LaunchAgents/sh.brew.gnupg.link-ssh-auth-socket.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- man launchd -->
+	<!-- Set the name of the Launchd task -->
+	<key>Label</key>
+	<string>sh.brew.gnupg.link-ssh-auth-sock</string>
+	<!-- Set a command to run and its arguments -->
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/sh</string>
+		<string>-c</string>
+		<string>/bin/ln -sf $HOME/.gnupg/S.gpg-agent.ssh $SSH_AUTH_SOCK</string>
+	</array>
+	<!-- Tells the task to run once the XML is loaded -->
+	<key>RunAtLoad</key>
+	<true />
+</dict>
+</plist>
+EOF
+```
+
+```
+launchctl load -F $HOME/Library/LaunchAgents/sh.brew.gnupg.link-ssh-auth-socket.plist
+launchctl list | grep link-ssh-auth-sock
+```
+
 ## 2. ZSH
 
 ```bash
